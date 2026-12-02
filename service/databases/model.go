@@ -14,6 +14,7 @@ type CreateDatabase struct {
 	MemoryLimitInGB                     *float64                     `json:"memoryLimitInGb,omitempty"`
 	DatasetSizeInGB                     *float64                     `json:"datasetSizeInGb,omitempty"`
 	SupportOSSClusterAPI                *bool                        `json:"supportOSSClusterApi,omitempty"`
+	ShardingType                        *string                      `json:"shardingType,omitempty"`
 	RespVersion                         *string                      `json:"respVersion,omitempty"`
 	UseExternalEndpointForOSSClusterAPI *bool                        `json:"useExternalEndpointForOSSClusterApi,omitempty"`
 	DataPersistence                     *string                      `json:"dataPersistence,omitempty"`
@@ -297,6 +298,10 @@ const (
 	MemoryStorageRam = "ram"
 	// MemoryStorageRamAndFlash stores data both in RAM and on SSD
 	MemoryStorageRamAndFlash = "ram-and-flash"
+
+	ShardingTypeDefaultRegexRules = "default-regex-rules"
+	ShardingTypeCustomRegexRules  = "custom-regex-rules"
+	ShardingTypeRedisOSSHashing   = "redis-oss-hashing"
 )
 
 func MemoryStorageValues() []string {
