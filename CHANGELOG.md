@@ -2,6 +2,11 @@
 All notable changes to this project will be documented in this file.
 See updating [Changelog example here](https://keepachangelog.com/en/1.0.0/).
 
+## 0.55.0 (Unreleased)
+
+### Added:
+* Added optional `databases.CreateDatabase.ShardingType` and constants for `default-regex-rules`, `custom-regex-rules`, and `redis-oss-hashing` so callers can select the hashing mode during database creation.
+
 ## 0.54.0 (Unreleased)
 
 ### Added:
