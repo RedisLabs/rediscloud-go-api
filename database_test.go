@@ -312,6 +312,7 @@ func TestDatabase_Get(t *testing.T) {
 		QueryPerformanceFactor: redis.String("Standard"),
 		RedisVersion:           redis.String("6.0.5"),
 		Clustering: &databases.Clustering{
+			HashingPolicy:  redis.String(databases.HashingPolicyCustom),
 			NumberOfShards: redis.Int(1),
 			RegexRules: []*databases.RegexRule{
 				{

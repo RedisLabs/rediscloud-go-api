@@ -100,7 +100,7 @@ type ReplicaOf struct {
 type Clustering struct {
 	NumberOfShards *int         `json:"numberOfShards,omitempty"`
 	RegexRules     []*RegexRule `json:"regexRules,omitempty"`
-	// TODO HashingPolicy interface{} `json:"hashingPolicy,omitempty"`
+	HashingPolicy  *string      `json:"hashingPolicy,omitempty"`
 }
 
 func (o Clustering) String() string {
@@ -298,6 +298,12 @@ const (
 	MemoryStorageRam = "ram"
 	// MemoryStorageRamAndFlash stores data both in RAM and on SSD
 	MemoryStorageRamAndFlash = "ram-and-flash"
+
+	// HashingPolicyStandard, HashingPolicyCustom, and HashingPolicyRedis are response
+	// values. Database creation requires the separate ShardingType values.
+	HashingPolicyStandard = "standard"
+	HashingPolicyCustom   = "custom"
+	HashingPolicyRedis    = "redis"
 
 	ShardingTypeDefaultRegexRules = "default-regex-rules"
 	ShardingTypeCustomRegexRules  = "custom-regex-rules"
