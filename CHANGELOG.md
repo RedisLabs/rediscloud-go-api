@@ -2,6 +2,11 @@
 All notable changes to this project will be documented in this file.
 See updating [Changelog example here](https://keepachangelog.com/en/1.0.0/).
 
+## 0.56.0 (Unreleased)
+
+### Added:
+* Added `databases.Clustering.HashingPolicy` and constants for the `standard`, `custom`, and `redis` response values so callers can read a database's current hashing mode.
+
 ## 0.55.0 (Unreleased)
 
 ### Added:
